@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+
+<html lang="hu">
+    <head>
+        <meta charset="UTF-8">
+        <title>Osztályzat értékelése</title>
+    </head>
+    <body>
+
+        <h1>Osztályzat értékelése</h1>
+
+        <label>Adj meg egy osztályzatot</label>
+
+        <input type="number" id="jegy" min="1" max="5">
+
+        <button onclick="ertekeles()">Értékelés</button>
+
+        <p id="eredmeny"></p>
+
+        <script>
+            function ertekeles() {
+                let jegy = Number(document.getElementById("jegy").value);
+                let szoveg;
+                
+                switch (jegy){
+                    case 1:
+                        szoveg = "Elégtelen";
+                        break;
+                    case 2:
+                        szoveg = "Elégleges";
+                        break;
+                    case 3: 
+                        szoveg = "Közepes";
+                        break;
+                    case 4: 
+                        szoveg = "Jó";
+                        break;
+                    case 5: 
+                        szoveg = "Jeles";
+                        break;
+                    default:
+                        szoveg ="Hibás osztályzát!"
+                }
+                document.getElementById("eredmeny").innerHTML =szoveg
+            }
+        </script>
+
+    </body>
+</html>

@@ -1,0 +1,19 @@
+{
+
+        "fcqebs_orarend": {
+        "ora": [
+            {
+            "tárgy": "Webprogramozás alapjai",
+            "idopont": "",
+            "nap": "szombat",
+            "tol":"9.30",
+            "ig":"13.00"
+        },
+        {
+            "helyszim": "Inf/124",
+            "oktato": "Dr. Dr BL",
+            "szak": "PTI Bsc"
+          }
+    ]
+}
+}

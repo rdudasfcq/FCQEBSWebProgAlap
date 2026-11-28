@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Tömb használata</title>
+    </head>
+    <body>
+    
+        <h2>JavaScript - Tömb használata</h2>
+        <p id="szöveg"> </p>
+
+        <button onclick="elso()">Első elem (0.index)</button>
+        <button onclick="masodik()">Második elem (1.index)</button>
+        <button onclick="harmadik()">Harmadik elem (2.elem)</button>
+
+        <script>
+            let nyelvek = ["HTML5","CSS3","JS"];
+
+            function elso() {
+                document.getElementById("szöveg").innerHTML = nyelvek[0];
+            }
+
+            function masodik() {
+                document.getElementById("szöveg").innerHTML = nyelvek[1];
+            }
+
+            function harmadik() {
+                document.getElementById("szöveg").innerHTML = nyelvek[2];
+            }
+
+        </script>
+    </body>
+</html>
