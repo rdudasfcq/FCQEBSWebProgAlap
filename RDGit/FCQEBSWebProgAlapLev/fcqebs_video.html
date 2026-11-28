@@ -31,7 +31,7 @@
         </header>
 
         <section>
-            <video src="fcqebs_video.mp4" id="video" autoplay="false" control width="600"></video>
+            <video src="fcqebs_video.mp4" id="video" autoplay="false" controls width="600"></video>
             <div class="grid">
 
             <div>
@@ -71,9 +71,7 @@
                 https://www.w3schools.com/html/html5_video.asp</a>
         </footer>
         <script>
-            let btnClick =(id,onclick) => document.getElementById(id).addEventListener
-            ("click","onclick");
-
+            let btnClick = (id, onclick) => document.getElementById(id).addEventListener("click", onclick);
             const video = document.querySelector("video");
 
             btnClick("start",   () => video.play());
@@ -86,7 +84,7 @@
 
             btnClick("veryslow",   () => video.playbackRate = 0.5);
             btnClick("slow",   () => video.playbackRate = 0.75);
-            btnClick("nornaml",   () => video.playbackRate = 1);
+            btnClick("normal",   () => video.playbackRate = 1);
             btnClick("fast",   () => video.playbackRate = 1.25);
             btnClick("veryfast",   () => video.playbackRate = 1.5);
 
@@ -95,7 +93,7 @@
             btnClick("big",   () => video.width = 800);
 
             btnClick("hasitended",   () => alert(video.ended));
-            btnClick("leanght",   () => alert(video.duration));
+            btnClick("lenght",   () => alert(video.duration));
             btnClick("currently",   () => alert(video.currentTime));
 
         </script>
