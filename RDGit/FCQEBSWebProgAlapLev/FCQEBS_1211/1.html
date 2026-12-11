@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="hu">
+
+<head>
+    <title>jQuery</title>
+    <meta charset="UTF-8">
+
+    <script src="jquery-4.1.0.js"></script>
+
+    <script>
+        $(document).ready(function() {
+
+            $("#gomb1").click(function() {
+                $("p").fadeOut(5000);
+            });
+
+            $("#gomb2").click(function() {
+                $("p").fadeIn(5000);
+            });
+
+            $("#gomb3").click(function() {
+                $("p").fadeToggle(2000);
+            });
+
+            $("#gomb4").click(function() {
+                $("form").fadeTo(2000, 0.1);
+            });
+
+            $("#gomb5").click(function() {
+                $("form").fadeTo(2000, 0.5);
+            });
+
+            $("#gomb6").click(function() {
+                $("form").fadeTo(2000, 0.8);
+            });
+
+            $("#gomb7").click(function() {
+                $("form").slideUp(3000);
+            });
+
+            $("#gomb8").click(function() {
+                $("form").slideDown(3000);
+            });
+
+            $("#gomb9").click(function() {
+                $("form").slideToggle(1000);
+            });
+
+        });
+    </script>
+</head>
+
+<body style="padding: 10px;">
+
+    <h2>jQuery feladatok</h2>
+
+    <p id="p1" style="font-size: 14pt"><b>A jQuery egy JavaScript programozói könyvtár,
+        amelyet John Resig kezdett fejleszteni.</b></p>
+    
+    <p id="p2">Elterjedtnek tekinthető, segítségével könnyen bejárható egy HTML oldal DOM-ja.</p>
+    <p id="p3">Effekteket és animációt adhatunk HTML elemeinkhez. Számtalan plugint írtak hozzá.</p>
+
+    <button id="gomb1" type="button"><strong>Elrejt</strong></button>
+    &nbsp;&nbsp;&nbsp;
+    <button id="gomb2" type="button"><strong>Megjelenít</strong></button>
+    &nbsp;&nbsp;&nbsp;
+    <button id="gomb3" type="button"><strong>Ki/Bekapcsol</strong></button>
+
+    <br><br>
+
+    <form style="padding: 20px; width: 300px; background-color:#afcff5">
+
+        <span style="font-size: 16pt"><b>Űrlap</b></span>
+
+        <br><br>
+
+        <b>Név:</b> <input id="nev" name="nev"><br><br>
+        <b>Email:</b> <input id="email" name="email"><br><br>
+        <b>Jelszó:</b> <input id="jelszo" name="jelszo" type="password"><br><br><br>
+
+        <input id="gomb" type="button" value="Jelentkezés">
+
+    </form>
+
+    <br>
+
+    <button id="gomb4" type="button"><strong>Áttetszőség 0.1</strong></button>
+    &nbsp;&nbsp;&nbsp;
+    <button id="gomb5" type="button"><strong>Áttetszőség 0.5</strong></button>
+    &nbsp;&nbsp;&nbsp;
+    <button id="gomb6" type="button"><strong>Áttetszőség 0.8</strong></button>
+    
+    <br><br>
+    <button id="gomb7" type="button"><strong>Elrejt (slideUp)</strong></button>
+    &nbsp;&nbsp;&nbsp;
+    <button id="gomb8" type="button"><strong>Megjelenít (slideDown)</strong></button>
+    &nbsp;&nbsp;&nbsp;
+    <button id="gomb9" type="button"><strong>Ki/Bekapcsol Ki/Be</strong></button>
+    
+</body>
+
+</html>

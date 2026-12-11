@@ -1,0 +1,34 @@
+{
+  "fcqebs_orarend": {
+    "ora": [
+      {
+        "targy": "Webprogramozás alapjai",
+        "idopont": {
+          "nap": "szombat",
+          "tol": "9.30",
+          "ig": "13.00"
+        },
+        "helyszin": "Inf/124",
+        "oktato": "Dr. BL",
+        "szak": "PTI Bsc",
+        "cim": [
+          {
+            "iranyitoszam": 3950,
+            "varos": "Sarospatak",
+            "utca": "Eotvos 7."
+          }
+        ],
+        "telefonszam": [
+          {
+            "tipus": "Vezetekes",
+            "szam": "0647 513-000"
+          },
+          {
+            "tipus": "Mobil",
+            "szam": "0670 555-4567"
+          }
+        ]
+      }
+    ]
+  }
+}
